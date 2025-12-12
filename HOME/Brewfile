@@ -7,12 +7,12 @@ brew "awscli"
 # Package compiler and linker metadata toolkit
 brew "pkgconf"
 # Create and run Linux containers using lightweight virtual machines
-brew "container"
+brew "container", link: false
 # Play, record, convert, and stream audio and video
 brew "ffmpeg"
 # Distributed revision control system
 brew "git"
-# GNU Pretty Good Privacy (PGP) package
+# GNU Privacy Guard (OpenPGP)
 brew "gnupg"
 # Tools and libraries to manipulate images in many formats
 brew "imagemagick"
@@ -99,6 +99,7 @@ vscode "bierner.markdown-footnotes"
 vscode "bierner.markdown-mermaid"
 vscode "bierner.markdown-preview-github-styles"
 vscode "bierner.markdown-yaml-preamble"
+vscode "github.codespaces"
 vscode "github.copilot"
 vscode "github.copilot-chat"
 vscode "gizak.shortcuts"
