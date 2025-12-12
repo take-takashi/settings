@@ -40,6 +40,12 @@ zinit light zsh-users/zsh-history-substring-search
 # 動的省略形管理で、短縮入力を展開・補完
 zinit light olets/zsh-abbr
 
+
+# Load completions
+autoload -U compinit && compinit
+# Replay all cached completions
+zinit cdreplay -q
+
 # ----- end for zinit ---------------------------------------------------------
 
 # ----- begin for zsh-abbr ----------------------------------------------------
