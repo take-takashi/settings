@@ -50,6 +50,9 @@ cask "discord"
 cask "draw-things"
 cask "font-hackgen"
 cask "font-hackgen-nerd"
+cask "font-plemol-jp"
+cask "font-plemol-jp-hs"
+cask "font-plemol-jp-nf"
 # Audio player
 cask "foobar2000"
 # Web browser
