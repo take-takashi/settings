@@ -7,6 +7,7 @@
 FILES_TO_LINK=(
 .codex/AGENTS.md
 .codex/config.toml
+.codex/prompts
 .config/nvim
 .config/wezterm
 .gemini/GEMINI.md
