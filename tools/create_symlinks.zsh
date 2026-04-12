@@ -8,7 +8,8 @@ FILES_TO_LINK=(
 .codex/AGENTS.md
 .codex/config.toml
 .codex/prompts
-.config/nvim
+.codex/rules
+.codex/skills
 .config/wezterm
 .gemini/GEMINI.md
 .gemini/settings.json

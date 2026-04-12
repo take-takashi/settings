@@ -1,3 +1,10 @@
+# OPENSPEC:START
+# OpenSpec shell completions configuration
+fpath=("/Users/takashi/.zsh/completions" $fpath)
+autoload -Uz compinit
+compinit
+# OPENSPEC:END
+
 # ----- begin for homebrew ----------------------------------------------------
 # homebrew向けのパス設定
 eval "$(/opt/homebrew/bin/brew shellenv)"
